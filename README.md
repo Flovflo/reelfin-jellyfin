@@ -1,6 +1,6 @@
 # ReelFin Companion
 
-**Jellyfin 12.1 / 12.2 · 1.0.1.0 · Version de test / Test build**
+**Jellyfin 12.1 – 12.4 · 1.0.1.0 · Version de test / Test build**
 
 [Français](#français) · [English](#english) · [Manifeste / Manifest](https://raw.githubusercontent.com/Flovflo/reelfin-jellyfin/main/manifest.json)
 
@@ -12,9 +12,11 @@ https://raw.githubusercontent.com/Flovflo/reelfin-jellyfin/main/manifest.json
 
 Quand vous reprenez un film ou un épisode, ReelFin peut demander à Jellyfin où se trouve l’image clé précédente dans le fichier. Le lecteur peut alors commencer à charger cette partie de la vidéo pendant qu’il analyse les métadonnées. Le gain dépend du fichier, du réseau et du cache.
 
-Nous distribuons ici l’extension facultative pour le **serveur Jellyfin 12.1 ou 12.2**. Le lecteur s’installe séparément sur iPhone, iPad ou Apple TV. Pour tester cette fonction, utilisez la version de test **ReelFin 1.0.5** avec le cache vidéo activé. La version 1.0.4 ne consulte pas l’extension.
+Nous distribuons ici l’extension facultative pour le **serveur Jellyfin 12.1 à 12.4**. Le lecteur s’installe séparément sur iPhone, iPad ou Apple TV. Pour tester cette fonction, utilisez la version de test **ReelFin 1.0.5** avec le cache vidéo activé. La version 1.0.4 ne consulte pas l’extension.
 
 **Mise à jour 1.0.1.0** — Chaque version éligible d’un même titre a désormais son propre index. Après la mise à jour, redémarrez Jellyfin puis lancez une fois la tâche d’indexation. Conservez le dépôt actuel.
+
+**Compatibilité vérifiée sur Mac Apple Silicon.** Nous avons testé le même paquet avec Jellyfin 12.1, 12.2, 12.3 et 12.4. Si vous avez déjà la version 1.0.1.0, gardez votre dépôt et votre installation. Après la mise à jour du serveur, vérifiez que ReelFin Companion est actif et relancez la tâche si le cache du serveur a été vidé.
 
 ### Installation sur le serveur
 
@@ -35,9 +37,11 @@ Nous distribuons ici l’extension facultative pour le **serveur Jellyfin 12.1 o
 
 When you resume a movie or episode, ReelFin can ask Jellyfin for the location of the preceding keyframe. The player can start fetching that part of the video while it reads the metadata. The benefit varies with the file, network and cache.
 
-This repository distributes the optional plugin for **Jellyfin Server 12.1 or 12.2**. Install the player separately on iPhone, iPad or Apple TV. Testing requires the **ReelFin 1.0.5 test build** with video caching enabled. ReelFin 1.0.4 does not query the plugin.
+This repository distributes the optional plugin for **Jellyfin Server 12.1 through 12.4**. Install the player separately on iPhone, iPad or Apple TV. Testing requires the **ReelFin 1.0.5 test build** with video caching enabled. ReelFin 1.0.4 does not query the plugin.
 
 **Update 1.0.1.0** — Each eligible version of a title now gets its own index. After updating, restart Jellyfin and run the indexing task once. Keep the existing repository.
+
+**Verified on Apple silicon Macs.** We tested the same package with Jellyfin 12.1, 12.2, 12.3 and 12.4. If you already have 1.0.1.0, keep your repository and installation. After upgrading the server, check that ReelFin Companion is active and rerun the task if you cleared the server cache.
 
 ### Server installation
 
