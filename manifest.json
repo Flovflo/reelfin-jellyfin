@@ -8,6 +8,14 @@
     "category": "General",
     "versions": [
       {
+        "version": "1.0.1.0",
+        "targetAbi": "12.1.0.0",
+        "sourceUrl": "https://raw.githubusercontent.com/Flovflo/reelfin-jellyfin/dbd238caaec0c3d0caf79a814e407bb607c683f5/packages/ReelFin_1.0.1.0.zip",
+        "checksum": "1091fdde216adedcd3ffc1eb5f987450",
+        "timestamp": "2026-12-12T08:51:40Z",
+        "changelog": "Index each eligible local or linked video version separately. After restarting Jellyfin, run Index ReelFin resume points once to add missing versions."
+      },
+      {
         "version": "1.0.0.0",
         "targetAbi": "12.1.0.0",
         "sourceUrl": "https://raw.githubusercontent.com/Flovflo/reelfin-jellyfin/4294da63203fcbc93358a1b3ea960a67052f7f7c/packages/ReelFin_1.0.0.0.zip",

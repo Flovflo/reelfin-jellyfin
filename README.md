@@ -1,6 +1,6 @@
 # ReelFin Companion
 
-**Jellyfin 12.1 · 1.0.0.0 · Version de test / Test build**
+**Jellyfin 12.1 / 12.2 · 1.0.1.0 · Version de test / Test build**
 
 [Français](#français) · [English](#english) · [Manifeste / Manifest](https://raw.githubusercontent.com/Flovflo/reelfin-jellyfin/main/manifest.json)
 
@@ -12,13 +12,15 @@ https://raw.githubusercontent.com/Flovflo/reelfin-jellyfin/main/manifest.json
 
 Quand vous reprenez un film ou un épisode, ReelFin peut demander à Jellyfin où se trouve l’image clé précédente dans le fichier. Le lecteur peut alors commencer à charger cette partie de la vidéo pendant qu’il analyse les métadonnées. Le gain dépend du fichier, du réseau et du cache.
 
-Nous distribuons ici l’extension facultative pour le **serveur Jellyfin 12.1**. Le lecteur s’installe séparément sur iPhone, iPad ou Apple TV. Pour tester cette fonction, utilisez la version de test **ReelFin 1.0.5** avec le cache vidéo activé. La version 1.0.4 ne consulte pas l’extension.
+Nous distribuons ici l’extension facultative pour le **serveur Jellyfin 12.1 ou 12.2**. Le lecteur s’installe séparément sur iPhone, iPad ou Apple TV. Pour tester cette fonction, utilisez la version de test **ReelFin 1.0.5** avec le cache vidéo activé. La version 1.0.4 ne consulte pas l’extension.
+
+**Mise à jour 1.0.1.0** — Chaque version éligible d’un même titre a désormais son propre index. Après la mise à jour, redémarrez Jellyfin puis lancez une fois la tâche d’indexation. Conservez le dépôt actuel.
 
 ### Installation sur le serveur
 
 1. Dans l’interface web de Jellyfin, ouvrez le **Tableau de bord** avec un compte administrateur. Dans **Extensions → Dépôts**, appuyez sur **+**. Selon la langue de l’interface, la rubrique peut s’appeler **Plugins**.
 2. Saisissez **ReelFin Companion** et collez l’URL complète du manifeste ci-dessus. Enregistrez en conservant les autres dépôts.
-3. Dans **Catalogue**, sélectionnez **ReelFin Companion** et choisissez **Installer**. Attendez la fin des lectures en cours avant de redémarrer Jellyfin.
+3. Dans **Plugins → All** ou **Catalogue**, sélectionnez **ReelFin Companion** et choisissez **Installer**. Attendez la fin des lectures en cours avant de redémarrer Jellyfin.
 4. Vérifiez que l’extension est active. Dans **Tâches planifiées**, lancez **Index ReelFin resume points**. Attendez la fin du premier passage. Celui-ci peut réveiller les disques réseau. Par défaut, la tâche s’exécute ensuite chaque jour à 4 h, heure du serveur, et ignore les fichiers inchangés.
 5. Fermez puis rouvrez ReelFin. Affichez la fiche d’un MP4 déjà commencé, puis choisissez **Reprendre**.
 
@@ -33,13 +35,15 @@ Nous distribuons ici l’extension facultative pour le **serveur Jellyfin 12.1**
 
 When you resume a movie or episode, ReelFin can ask Jellyfin for the location of the preceding keyframe. The player can start fetching that part of the video while it reads the metadata. The benefit varies with the file, network and cache.
 
-This repository distributes the optional plugin for **Jellyfin Server 12.1**. Install the player separately on iPhone, iPad or Apple TV. Testing requires the **ReelFin 1.0.5 test build** with video caching enabled. ReelFin 1.0.4 does not query the plugin.
+This repository distributes the optional plugin for **Jellyfin Server 12.1 or 12.2**. Install the player separately on iPhone, iPad or Apple TV. Testing requires the **ReelFin 1.0.5 test build** with video caching enabled. ReelFin 1.0.4 does not query the plugin.
+
+**Update 1.0.1.0** — Each eligible version of a title now gets its own index. After updating, restart Jellyfin and run the indexing task once. Keep the existing repository.
 
 ### Server installation
 
 1. Sign in to Jellyfin Web as an administrator. Open **Dashboard → Plugins → Repositories** and select **+**.
 2. Enter **ReelFin Companion** and paste the full manifest URL above. Save it alongside your existing repositories.
-3. In **Catalog**, select **ReelFin Companion** and choose **Install**. Wait for active playback sessions to finish before restarting Jellyfin.
+3. In **Plugins → All** or **Catalog**, select **ReelFin Companion** and choose **Install**. Wait for active playback sessions to finish before restarting Jellyfin.
 4. Check that the plugin is active. Under **Scheduled Tasks**, run **Index ReelFin resume points** and wait for it to finish. The first run may wake network drives. The task runs daily at 04:00 server time by default and skips unchanged files.
 5. Quit and reopen ReelFin. Open a partially watched MP4 and select **Resume**.
 
@@ -50,4 +54,4 @@ This repository distributes the optional plugin for **Jellyfin Server 12.1**. In
 - The plugin stores indexes under `reelfin-index` in the server cache. It leaves videos and watch progress untouched. Looking up a position requires a Jellyfin user session and playback permission for that title.
 - To remove the plugin, uninstall it in the dashboard and restart Jellyfin. You can also remove the repository. ReelFin works without the plugin.
 
-[Jellyfin documentation](https://jellyfin.org/docs/general/server/plugins/) · [ZIP](packages/ReelFin_1.0.0.0.zip) · [SHA-256](packages/ReelFin_1.0.0.0.zip.sha256)
+[Jellyfin documentation](https://jellyfin.org/docs/general/server/plugins/) · [ZIP](packages/ReelFin_1.0.1.0.zip) · [SHA-256](packages/ReelFin_1.0.1.0.zip.sha256)
