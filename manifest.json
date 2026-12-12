@@ -1,0 +1,20 @@
+[
+  {
+    "guid": "44bca2fe-a747-4f5c-b3e6-433c7ea57ed1",
+    "name": "ReelFin Companion",
+    "description": "Prepares a small index for eligible local MP4, M4V and MOV files. After installing, restart Jellyfin and run Index ReelFin resume points in Scheduled Tasks. Requires a compatible ReelFin client.",
+    "overview": "Pre-index MP4 resume points for ReelFin.",
+    "owner": "Flovflo",
+    "category": "General",
+    "versions": [
+      {
+        "version": "1.0.0.0",
+        "targetAbi": "12.1.0.0",
+        "sourceUrl": "https://raw.githubusercontent.com/Flovflo/reelfin-jellyfin/4294da63203fcbc93358a1b3ea960a67052f7f7c/packages/ReelFin_1.0.0.0.zip",
+        "checksum": "e533e6c9569ddcd46228c66df6900907",
+        "timestamp": "2026-12-12T08:35:11Z",
+        "changelog": "First test build for Jellyfin 12.1. Indexing runs daily at 04:00 server time and skips unchanged files. The client can request a byte offset for an eligible resume."
+      }
+    ]
+  }
+]
